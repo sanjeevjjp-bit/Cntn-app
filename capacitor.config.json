@@ -1,0 +1,12 @@
+{
+  "appId": "com.cntn.gang",
+  "appName": "CNTN",
+  "webDir": "dist",
+  "server": {
+    "url": "https://YOUR-DEPLOYED-SITE.example.com",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
